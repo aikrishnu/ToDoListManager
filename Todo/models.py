@@ -70,6 +70,10 @@ class TodoList:
         self.tasks.remove(task)
         return task
 
+    def all_tasks(self):
+        """All tasks, earliest due date first; tasks without a due date go last."""
+        return sorted(self.tasks, key=lambda t: (t.due is None, t.due or date.max))
+
     def open_tasks(self):
         """Open tasks, earliest due date first; tasks without a due date go last."""
         open_list = [t for t in self.tasks if not t.done]

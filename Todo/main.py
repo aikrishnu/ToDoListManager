@@ -23,18 +23,31 @@ def ask_due_date():
         except ValueError:
             print("That is not a valid date. Example: 2026-12-31")
 
+def ask_priority():
+    """Ask for a priority; blank means medium."""
+    while True:
+        text = input(f"Priority ({'/'.join(PRIORITIES)}, Enter for medium): ").strip().lower()
+        if not text:
+            return "medium"
+        if text in PRIORITIES:
+            return text
+        print(f"Please enter one of: {', '.join(PRIORITIES)}.")
 
 def show(tasks, empty_message):
     if not tasks:
         print(empty_message)
         return
-    for task in tasks:
-        print(task)
+    else:
+        print(f"=== {len(tasks)} task(s) ===")
+        for task in tasks:
+            print(task)
+        return
 
 
 def add_task(todo):
     title = input("Task title: ")
-    priority = input(f"Priority ({'/'.join(PRIORITIES)}, Enter for medium): ").strip().lower() or "medium"
+    priority = ask_priority()
+    # priority = input(f"Priority ({'/'.join(PRIORITIES)}, Enter for medium): ").strip().lower() or "medium"
     due = ask_due_date()
     try:
         task = todo.add(title, priority, due)
@@ -44,6 +57,8 @@ def add_task(todo):
 
 
 def change_task(todo, action, past_tense):
+    #print(todo, action, past_tense)
+    show(todo.all_tasks(), "No tasks yet.")
     task_id = ask_int("Task number: ")
     if task_id is None:
         return

@@ -1,6 +1,6 @@
 # Stage 1 Exercises: Console To Do List Manager
  
-## Run it
+## Run it - Done.
 ```bash
 python main.py
 ```
@@ -17,8 +17,8 @@ Keep this split. In later stages you will replace `main.py` with a Streamlit pag
 `models.py` will keep working unchanged.
  
 ## Step 0: Understand what you have (30 minutes)
-- [ ] Run the app and try every menu option
-- [ ] Try bad input: empty title, a bad date (`2026-13-45`), a task number that doesn't exist
+- [ ] Run the app and try every menu option - Done.
+- [ ] Try bad input: empty title, a bad date (`2026-13-45`), a task number that doesn't exist- Done.
 - [ ] Read `models.py` top to bottom. For each method, say in one sentence what it does
 - [ ] Find where the list comprehension is used and rewrite one as a normal `for` loop
  
