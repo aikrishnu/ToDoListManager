@@ -34,6 +34,7 @@ def ask_priority():
         print(f"Please enter one of: {', '.join(PRIORITIES)}.")
 
 def show(tasks, empty_message):
+    """Print each task in a list, or show a message when the list is empty."""
     if not tasks:
         print(empty_message)
         return
@@ -45,6 +46,7 @@ def show(tasks, empty_message):
 
 
 def add_task(todo):
+    """Prompt for task details and add the task to the given to-do list."""
     title = input("Task title: ")
     priority = ask_priority()
     # priority = input(f"Priority ({'/'.join(PRIORITIES)}, Enter for medium): ").strip().lower() or "medium"
@@ -57,6 +59,7 @@ def add_task(todo):
 
 
 def change_task(todo, action, past_tense):
+    """Show available tasks, ask for an ID, and apply the requested action."""
     #print(todo, action, past_tense)
     show(todo.all_tasks(), "No tasks yet.")
     task_id = ask_int("Task number: ")
@@ -69,6 +72,7 @@ def change_task(todo, action, past_tense):
         print(error)
 
 def main():
+    """Run the interactive menu until the user chooses to quit."""
     todo = TodoList()
     menu = """
         === To Do List Manager ===

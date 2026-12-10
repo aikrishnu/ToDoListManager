@@ -19,11 +19,11 @@ Keep this split. In later stages you will replace `main.py` with a Streamlit pag
 ## Step 0: Understand what you have (30 minutes)
 - [ ] Run the app and try every menu option - Done.
 - [ ] Try bad input: empty title, a bad date (`2026-13-45`), a task number that doesn't exist- Done.
-- [ ] Read `models.py` top to bottom. For each method, say in one sentence what it does
-- [ ] Find where the list comprehension is used and rewrite one as a normal `for` loop
+- [ ] Read `models.py` top to bottom. For each method, say in one sentence what it does - Done.
+- [ ] Find where the list comprehension is used and rewrite one as a normal `for` loop - Not able to understand.
  
 ## Level 1: Small changes
-- [ ] Show the task count: "You have 3 open tasks" above the open-task list
+- [ ] Show the task count: "You have 3 open tasks" above the open-task list - Done.
 - [ ] Add a **notes** field to `Task` (optional text) and ask for it when adding
 - [ ] Add an **edit title** menu option (add `rename(task_id, new_title)` to `TodoList`)
 - [ ] Add an **edit priority** option, with the same validation as when adding
